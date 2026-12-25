@@ -731,11 +731,6 @@ body[data-role="manager"] .chat-fab,body[data-role="manager"] #chat-box{display:
 .msg{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.7;white-space:pre-wrap;color:var(--ink)}
 
 .foot{margin-top:28px;text-align:center;font-size:12px;color:var(--ink-3)}
-.prototype-bar{
-  position:fixed;left:236px;right:0;bottom:0;background:rgba(15,61,46,.92);color:#D9E7DF;font-size:12px;padding:6px 16px;text-align:center;backdrop-filter:blur(4px);z-index:5;
-}
-.login-view .prototype-bar{left:0}
-.page{padding-bottom:34px}
 [hidden]{display:none!important}
 
 @media (max-width:1180px){
@@ -759,7 +754,6 @@ body[data-role="manager"] .chat-fab,body[data-role="manager"] #chat-box{display:
   .main{margin-left:0;padding:18px 14px 96px}
   .g-2,.g-4,.steps,.inv,.sv,.hero-stats{grid-template-columns:1fr}
   .page-head{flex-direction:column;align-items:flex-start}
-  .prototype-bar{display:none}
 }
 </style>
 </head>
@@ -1874,7 +1868,6 @@ body[data-role="manager"] .chat-fab,body[data-role="manager"] #chat-box{display:
 
 <p class="foot">明天备多少 · 一个人开店，也有个搭子。</p>
 </main>
-<div class="prototype-bar">原型预览 · 示例日期 2026-12-23 · 页面切换仅为演示，所有数字均为算法在示例日期下的真实计算结果</div>
 </div>
 
 <!-- 支付收银台（模拟）：微信/支付宝扫码 → 虚拟二维码 → 支付成功 -->
@@ -1999,7 +1992,7 @@ body[data-role="manager"] .chat-fab,body[data-role="manager"] #chat-box{display:
 <script type="application/json" class="sup-meta-json">{"面粉粮油":{"d":"按订单送货","o":93},"肉类配送":{"d":"按订单送货","o":96},"蔬菜配送":{"d":"叶菜当日凌晨到货","o":99},"日配":{"d":"茶叶蛋日配 · 当天到货","o":95},"水果批发":{"d":"凌晨批发直送 · 明早 5:00 到","o":98},"丸滑冻品":{"d":"速冻品 · 前一晚移冷藏解冻","o":94},"主食供应":{"d":"面饼按包折算 · 隔日补货","o":97}}</script>
 
 <script>
-// 原型演示用：只负责 登录页 ⇄ 应用 的切换和页面导航，不含任何业务逻辑（正式实现中请删除这段）
+// 页面导航层：负责 登录页 ⇄ 应用 的切换和页面导航，不含业务逻辑
 (function(){
   var login=document.getElementById('view-login'), app=document.getElementById('view-app');
   var curStall='baozi', curPage=null, curRole='owner';
